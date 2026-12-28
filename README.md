@@ -13,6 +13,6 @@ quirky project sector.
 **Projects**
 
 - [Dun](https://dun-app.netlify.app): a habit tracker for friends, families and teams
-- [IdeaForge](https://github.com/GitUserKudzi/IdeaForge): an ideas board where people post, vote and comment
-- [Digital Ambassador](https://github.com/GitUserKudzi/Digital-ambassador-): a website for free digital skills courses
+- IdeaForge: an ideas board where people post, vote and comment
+- Digital Ambassador: a website for free digital skills courses
 - [Kushita](https://github.com/GitUserKudzi/Kushita-Project): an online marketplace, at the design stage

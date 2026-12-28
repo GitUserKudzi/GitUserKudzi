@@ -2,9 +2,11 @@
   <img src="images/banner.png" alt="Kudzai, software developer" width="100%">
 </p>
 
-I work across software engineering, networking and AI
-optimization. I like appealing logos, satisfying interfaces, and bringing
-heritage and culture into what I build. The occasional quirky project too.
+Software developer treading the waters of networking, software engineering and
+AI optimization, with a focus on appealing and interesting designs in logos and
+satisfying experiences in the UI, while tying together heritage and culture into
+the mix to bring authentic software that satisfies need, and the occasional
+quirky project sector.
 
 **Languages and tools:** Flutter, TypeScript, HTML, CSS and shell scripting
 
